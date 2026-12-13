@@ -1,6 +1,6 @@
 - 👋 Hi, I’m @SumitKD2007
 - 👀 I’m interested in Learning new things.
-- 🌱 I’m currently studying for entrance exams in engineering colleges.
+
 
 
 <!---
